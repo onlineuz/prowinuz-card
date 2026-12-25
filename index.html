@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="PROWIN.UZ — plastik va alyumin romlar, eshiklar va fasadlar. Bog‘lanish uchun bizga murojaat qiling.">
+  <title>PROWIN.UZ | Aloqa</title>
+  <style>
+    :root{--red:#e31e24;--black:#111;--muted:#777;--line:#e9e9e9}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:#f3f3f3;color:var(--black);font-family:Arial,Helvetica,sans-serif;display:flex;align-items:center;justify-content:center;padding:24px}
+    .card{width:100%;max-width:440px;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 18px 55px #00000012}
+    .hero{background:var(--black);color:#fff;padding:34px 28px 30px;text-align:center;position:relative}
+    .hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--red)}
+    .mark{width:54px;height:54px;margin:0 auto 16px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:3px}
+    .mark i{display:block;background:var(--red)}
+    .mark i:nth-child(2),.mark i:nth-child(3){background:#fff}
+    .brand{font-size:30px;font-weight:900;letter-spacing:1.8px;margin:0}
+    .brand span{color:var(--red)}
+    .tagline{font-size:12px;letter-spacing:2px;color:#c9c9c9;margin:9px 0 0;text-transform:uppercase}
+    .body{padding:26px 24px 24px}
+    h2{font-size:17px;margin:0 0 8px}
+    .services{font-size:13px;line-height:1.7;color:#555;margin:0 0 23px}
+    .label{font-size:11px;font-weight:700;letter-spacing:1.5px;color:#999;text-transform:uppercase;margin:20px 0 10px}
+    .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;border-radius:12px;text-decoration:none;font-size:15px;font-weight:700;margin:10px 0;border:1px solid var(--line);color:var(--black);transition:transform .15s,background .15s}
+    .btn:active{transform:scale(.985)}
+    .btn.primary{background:var(--red);color:#fff;border-color:var(--red)}
+    .btn.dark{background:#171717;color:#fff;border-color:#171717}
+    .btn .ico{font-size:18px;min-width:20px}
+    .phones{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .phones .btn{font-size:13px;padding:8px;margin:0}
+    .socials{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .socials .btn{margin:0}
+    footer{text-align:center;font-size:11px;color:#aaa;padding:0 20px 22px}
+    @media(max-width:360px){body{padding:12px}.body{padding:22px 17px}.phones{grid-template-columns:1fr}.brand{font-size:27px}}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header class="hero">
+      <div class="mark" aria-label="PROWIN belgisi"><i></i><i></i><i></i><i></i></div>
+      <h1 class="brand">PROWIN<span>.UZ</span></h1>
+      <p class="tagline">Sifat va ishonch</p>
+    </header>
+    <section class="body">
+      <h2>Biz bilan bog‘laning</h2>
+      <p class="services">PLASTIK VA ALYUMIN ROMLAR<br>ESHIKLAR · FASADLAR</p>
+
+      <div class="label">Telefon orqali</div>
+      <div class="phones">
+        <a class="btn dark" href="tel:+998875381111"><span class="ico">☎</span> +998 87 538 11 11</a>
+        <a class="btn dark" href="tel:+998974504477"><span class="ico">☎</span> +998 97 450 44 77</a>
+      </div>
+
+      <div class="label">Ijtimoiy tarmoqlar</div>
+      <div class="socials">
+        <a class="btn" href="https://t.me/PRO_WIN_UZ" target="_blank" rel="noopener"><span class="ico">➤</span> Telegram</a>
+        <a class="btn" href="https://www.instagram.com/pro.win.uz/" target="_blank" rel="noopener"><span class="ico">◎</span> Instagram</a>
+      </div>
+      <a class="btn primary" href="https://t.me/PRO_WIN_UZ" target="_blank" rel="noopener"><span class="ico">✉</span> Buyurtma berish</a>
+    </section>
+    <footer>© <span id="year"></span> PROWIN.UZ. Barcha huquqlar himoyalangan.</footer>
+  </main>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
